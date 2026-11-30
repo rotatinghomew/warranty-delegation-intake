@@ -69,8 +69,9 @@
       "revision": 1,
       "summary": {
         "n": 3,
-        "first": 6.7
-      }
+        "avg": 6.7
+      },
+      "display": "合成北区压力"
     },
     {
       "id": "power-s-27",
@@ -84,8 +85,9 @@
       "revision": 1,
       "summary": {
         "n": 2,
-        "first": 85
-      }
+        "avg": 86.0
+      },
+      "display": "合成南区供电"
     },
     {
       "id": "pressure-n-112",
@@ -99,8 +101,9 @@
       "revision": 1,
       "summary": {
         "n": 2,
-        "first": 7.3
-      }
+        "avg": 7.35
+      },
+      "display": "合成北区压力"
     },
     {
       "id": "pressure-n-110",
@@ -115,8 +118,9 @@
       "revision": 2,
       "summary": {
         "n": 3,
-        "first": 6.7
-      }
+        "avg": 6.8
+      },
+      "display": "合成北区压力"
     }
   ],
   "identity_notices": [
