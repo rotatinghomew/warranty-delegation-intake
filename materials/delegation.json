@@ -1,0 +1,86 @@
+{
+  "organizations": [
+    {
+      "id": "plant-elm",
+      "realm": "plant"
+    },
+    {
+      "id": "main-vendor",
+      "realm": "vendor"
+    },
+    {
+      "id": "regional-desk",
+      "realm": "region"
+    },
+    {
+      "id": "other-vendor",
+      "realm": "alternate"
+    }
+  ],
+  "directory": [
+    {
+      "subject": "oper-1",
+      "organization": "main-vendor",
+      "person": "P21"
+    },
+    {
+      "subject": "rep-3",
+      "organization": "other-vendor",
+      "person": "P24"
+    },
+    {
+      "subject": "exam-9",
+      "organization": "regional-desk",
+      "person": "P31"
+    },
+    {
+      "subject": "exam-5",
+      "organization": "regional-desk",
+      "person": "P21"
+    }
+  ],
+  "equipment": [
+    {
+      "account": "device-checker",
+      "tenant": "plant-elm",
+      "district": "north",
+      "uses": [
+        "submit",
+        "inspect"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "pressure-n-110",
+      "account": "device-checker",
+      "district": "north",
+      "kind": "pressure",
+      "values": [
+        6.7,
+        6.8,
+        6.6
+      ]
+    },
+    {
+      "id": "power-s-27",
+      "account": "device-checker",
+      "district": "south",
+      "kind": "power",
+      "values": [
+        85,
+        87
+      ]
+    },
+    {
+      "id": "pressure-n-112",
+      "account": "device-checker",
+      "district": "north",
+      "kind": "pressure",
+      "values": [
+        7.3,
+        7.4
+      ]
+    }
+  ]
+}
