@@ -15,6 +15,10 @@
     {
       "id": "other-vendor",
       "realm": "alternate"
+    },
+    {
+      "id": "local-directory",
+      "realm": "factory-directory"
     }
   ],
   "directory": [
@@ -36,7 +40,7 @@
     {
       "subject": "exam-5",
       "organization": "regional-desk",
-      "person": "P21"
+      "person": "P45"
     }
   ],
   "equipment": [
@@ -46,7 +50,8 @@
       "district": "north",
       "uses": [
         "submit",
-        "inspect"
+        "inspect",
+        "delegate-review"
       ]
     }
   ],
@@ -60,7 +65,12 @@
         6.7,
         6.8,
         6.6
-      ]
+      ],
+      "revision": 1,
+      "summary": {
+        "n": 3,
+        "first": 6.7
+      }
     },
     {
       "id": "power-s-27",
@@ -70,7 +80,12 @@
       "values": [
         85,
         87
-      ]
+      ],
+      "revision": 1,
+      "summary": {
+        "n": 2,
+        "first": 85
+      }
     },
     {
       "id": "pressure-n-112",
@@ -80,7 +95,64 @@
       "values": [
         7.3,
         7.4
+      ],
+      "revision": 1,
+      "summary": {
+        "n": 2,
+        "first": 7.3
+      }
+    },
+    {
+      "id": "pressure-n-110",
+      "account": "device-checker",
+      "district": "north",
+      "kind": "pressure",
+      "values": [
+        6.7,
+        6.8,
+        6.9
+      ],
+      "revision": 2,
+      "summary": {
+        "n": 3,
+        "first": 6.7
+      }
+    }
+  ],
+  "identity_notices": [
+    {
+      "id": "d-11",
+      "issuer": "local-directory",
+      "accounts": [
+        "main-vendor/oper-1",
+        "regional-desk/exam-5"
+      ],
+      "person": "P21"
+    }
+  ],
+  "profile": {
+    "pressure": {
+      "public_sections": [
+        "summary"
+      ],
+      "factory_only": [
+        "values"
+      ],
+      "available_opinion_sections": [
+        "equipment-scope",
+        "pressure-method"
+      ]
+    },
+    "power": {
+      "public_sections": [
+        "summary"
+      ],
+      "factory_only": [
+        "values"
+      ],
+      "available_opinion_sections": [
+        "power-stability"
       ]
     }
-  ]
+  }
 }
